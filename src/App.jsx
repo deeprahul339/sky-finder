@@ -17,7 +17,7 @@ function App() {
           <Header />
           <Routes>
             <Route path="/explore" element={<div>Explore Page</div>} />
-            <Route path="/" element={<div>Flights Page</div>} />
+            <Route path="/" element={<Flights />} />
             <Route path="/flights" element={<Flights />} />
             <Route path="/hotels" element={<div>Hotels Page</div>} />
             <Route
